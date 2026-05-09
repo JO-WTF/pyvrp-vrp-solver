@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyvrp-vrp-solver"
+version = "0.1.0"
+description = "A small VRPLIB .vrp solver based on pyvrp"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pyvrp>=0.13.3",
+    "vrplib",
+]
+
+[tool.uv]
+package = false

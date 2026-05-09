@@ -1,0 +1,3 @@
+numpy
+pyvrp>=0.13.3
+vrplib
