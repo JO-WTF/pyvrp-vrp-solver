@@ -1,4 +1,5 @@
 {
+    "flake8.args": [],
     "chat.tools.terminal.autoApprove": {
         "/^/Users/zhaoyu/Documents/pyvrp-vrp-solver/\\.venv/bin/python test_solve\\.py$/": {
             "approve": true,

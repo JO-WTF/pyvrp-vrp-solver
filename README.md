@@ -44,10 +44,10 @@ python local_run.py X-n101-k25 --time-limit 10
 python local_run.py --list
 ```
 
-如果使用 `uv`，当前项目配置为不打包安装自身；已有 `.venv` 时可直接复用环境：
+如果使用 `uv`：
 
 ```bash
-uv run --no-sync local_run.py X-n101-k25 --time-limit 10
+uv run local_run.py X-n101-k25 --time-limit 10
 ```
 
 常用参数：
@@ -99,4 +99,40 @@ for path in iter_instance_paths("data", pattern="*.vrp", extensions="vrp"):
 
 ```bash
 python -m unittest discover -s tests
+```
+
+## 求解器对比
+
+遍历 `data/` 下所有实例，分别用本地 pyvrp runner 和 `vrp-cli` 求解 100 秒。
+结果写入根目录 `solver_comparison.csv`。CSV 以
+`instance + solver + time_limit` 为唯一键做 upsert：已成功完成的组合会自动跳过，
+失败或中断未完成的组合会在下次运行时继续求解，支持断点续跑。
+
+```bash
+uv run compare_solvers.py
+```
+
+小规模试跑：
+
+```bash
+uv run compare_solvers.py --limit 1 --time-limit 1
+```
+
+也可以单独运行本地 pyvrp runner：
+
+```bash
+uv run local_run.py C1_2_1
+```
+
+如果 `vrp-cli` 的时间参数不是 `--time-limit`，可调整：
+默认 `vrp-cli` 命令等价于：
+
+```bash
+vrp-cli solve solomon data/C1_2_1.TXT --max-time=100 --max-generations=1000000
+```
+
+如果需要调整：
+
+```bash
+uv run compare_solvers.py --vrp-cli-time-flag <flag> --vrp-cli-time-style separate
 ```

@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 /solutions/*
 !/solutions/.gitkeep
+/.compare_solutions/
 /data/*
 !/data/.gitkeep
 .DS_Store

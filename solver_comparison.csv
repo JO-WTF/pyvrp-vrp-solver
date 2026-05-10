@@ -1,0 +1,11 @@
+instance,path,solver,time_limit_s,objective,status,elapsed_s,command,error,completed_at
+C1_2_1,data/C1_2_1.TXT,pyvrp,30,2690,ok,30.092,uv run --no-sync local_run.py C1_2_1 --data-dir data --solutions-dir .compare_solutions/pyvrp --time-limit 30 --seed 0,,2026-05-10T02:13:20.663801+00:00
+C1_2_1,data/C1_2_1.TXT,vrp-cli,30,2704.57,ok,30.010,vrp-cli solve solomon data/C1_2_1.TXT --max-time=30 --max-generations=1000000,,2026-05-10T02:13:50.674828+00:00
+C1_2_10,data/C1_2_10.TXT,pyvrp,30,2616,ok,30.085,uv run --no-sync local_run.py C1_2_10 --data-dir data --solutions-dir .compare_solutions/pyvrp --time-limit 30 --seed 0,,2026-05-10T02:14:20.760217+00:00
+C1_2_10,data/C1_2_10.TXT,vrp-cli,30,2707.35,ok,30.014,vrp-cli solve solomon data/C1_2_10.TXT --max-time=30 --max-generations=1000000,,2026-05-10T02:14:50.774676+00:00
+C1_2_2,data/C1_2_2.TXT,pyvrp,30,2685,ok,30.096,uv run --no-sync local_run.py C1_2_2 --data-dir data --solutions-dir .compare_solutions/pyvrp --time-limit 30 --seed 0,,2026-05-10T02:15:20.871449+00:00
+C1_2_2,data/C1_2_2.TXT,vrp-cli,30,2798.39,ok,30.013,vrp-cli solve solomon data/C1_2_2.TXT --max-time=30 --max-generations=1000000,,2026-05-10T02:15:50.885540+00:00
+C1_2_3,data/C1_2_3.TXT,pyvrp,30,2664,ok,30.101,uv run --no-sync local_run.py C1_2_3 --data-dir data --solutions-dir .compare_solutions/pyvrp --time-limit 30 --seed 0,,2026-05-10T02:16:20.987247+00:00
+C1_2_3,data/C1_2_3.TXT,vrp-cli,30,2842.33,ok,30.013,vrp-cli solve solomon data/C1_2_3.TXT --max-time=30 --max-generations=1000000,,2026-05-10T02:16:51.001156+00:00
+C1_2_4,data/C1_2_4.TXT,pyvrp,30,2616,ok,30.084,uv run --no-sync local_run.py C1_2_4 --data-dir data --solutions-dir .compare_solutions/pyvrp --time-limit 30 --seed 0,,2026-05-10T02:17:21.086377+00:00
+C1_2_4,data/C1_2_4.TXT,vrp-cli,30,2695.45,ok,30.016,vrp-cli solve solomon data/C1_2_4.TXT --max-time=30 --max-generations=1000000,,2026-05-10T02:17:51.102883+00:00

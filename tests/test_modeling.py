@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class ModelingTest(unittest.TestCase):
     def test_builds_solomon_problem_data(self) -> None:
         instance = vrplib.read_instance(
-            ROOT / "data" / "_sample_solomon.txt",
+            ROOT / "data" / "C1_2_1.TXT",
             instance_format="solomon",
             compute_edge_weights=True,
         )

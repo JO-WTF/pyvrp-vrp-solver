@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class ReaderTest(unittest.TestCase):
     def test_reads_sample_solomon_problem(self) -> None:
-        problem = read_problem_data(ROOT / "data" / "_sample_solomon.txt")
+        problem = read_problem_data(ROOT / "data" / "C1_2_1.TXT")
 
         self.assertGreater(problem.num_clients, 0)
         self.assertGreater(problem.num_vehicle_types, 0)
